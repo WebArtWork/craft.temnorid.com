@@ -1,141 +1,160 @@
 {
   "dependencies": {
     "com.itkamianets.3d-constructor-character-view-camera": {
-      "version": "https://github.com/IT-Kamianets/3d-constructor-character-view-camera.git",
+      "version": "https://github.com/IT-Kamianets/3d-constructor-character-view-camera.git#v0.3.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.itkamianets.3d-unity-core": "0.1.0",
-        "com.itkamianets.3d-unity-input": "0.1.0",
-        "com.itkamianets.3d-unity-character": "0.1.0",
+        "com.itkamianets.3d-unity-core": "0.2.0",
+        "com.itkamianets.3d-unity-input": "0.2.0",
+        "com.itkamianets.3d-unity-character": "0.2.0",
         "com.unity.modules.physics": "1.0.0"
       },
-      "hash": "dbbd9e72e5aefb01b53019c91c7cfe1f2ee3facb"
+      "hash": "b2d56b210b19f9f2e8ecfdba736f2f4ecbd07ba8"
     },
     "com.itkamianets.3d-constructor-character-view-controls": {
-      "version": "https://github.com/IT-Kamianets/3d-constructor-character-view-controls.git",
+      "version": "https://github.com/IT-Kamianets/3d-constructor-character-view-controls.git#v0.3.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.itkamianets.3d-unity-core": "0.1.0",
-        "com.itkamianets.3d-unity-input": "0.1.0",
-        "com.itkamianets.3d-unity-character": "0.1.0",
-        "com.itkamianets.3d-constructor-character-view-camera": "0.1.0"
+        "com.itkamianets.3d-unity-core": "0.2.0",
+        "com.itkamianets.3d-unity-input": "0.2.0",
+        "com.itkamianets.3d-unity-character": "0.2.0",
+        "com.itkamianets.3d-constructor-character-view-camera": "0.3.0"
       },
-      "hash": "51ca9abf707f796748c684b83336e1be9bcb4d8d"
+      "hash": "420a5affd9a11cd6f25a0d77848a3eedaa057658"
     },
     "com.itkamianets.3d-unity-account": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-account.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-account.git#v0.3.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.modules.unitywebrequest": "1.0.0",
         "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.nuget.newtonsoft-json": "3.2.2"
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.itkamianets.3d-unity-core": "0.2.0"
       },
-      "hash": "87b7263e6315d169f45fbc7f02b98b23608e2c07"
+      "hash": "22fcc5899cf34fe745f95c20174608a4daed6003"
     },
-    "com.itkamianets.3d-unity-character": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-character.git",
+    "com.itkamianets.3d-unity-assetra": {
+      "version": "https://github.com/IT-Kamianets/3d-unity-assetra.git#v0.3.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.itkamianets.3d-unity-core": "0.1.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      },
+      "hash": "e4c530eac1eb2d6223fe4dfea4c6e55da881197f"
+    },
+    "com.itkamianets.3d-unity-character": {
+      "version": "https://github.com/IT-Kamianets/3d-unity-character.git#v0.2.0",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.itkamianets.3d-unity-core": "0.2.0",
         "com.unity.modules.physics": "1.0.0",
         "com.unity.modules.animation": "1.0.0"
       },
-      "hash": "f4ce7f4ce79b6e1642deb1cbb0df3f9586d00b80"
+      "hash": "62c5205858dc2ad051b2c424c876edb960646d07"
     },
     "com.itkamianets.3d-unity-core": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-core.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-core.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "d4d8f944759ae32d7ee2a3111aa1904c3f53a06a"
+      "hash": "03cdcfd0d1667b6fdb2b16caaff73f5193c1aaec"
     },
     "com.itkamianets.3d-unity-graybox": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-graybox.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-graybox.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "2d71d364902be7f37b7ea45e26a2c3e7fa07a9f9"
+      "hash": "b725e451ac44b536cd5bb007f8eb69b922b33a5e"
     },
     "com.itkamianets.3d-unity-input": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-input.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-input.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.itkamianets.3d-unity-core": "0.1.0",
+        "com.itkamianets.3d-unity-core": "0.2.0",
         "com.unity.inputsystem": "1.20.0",
         "com.unity.ugui": "2.6.0",
         "com.unity.modules.xr": "1.0.0"
       },
-      "hash": "b380862568245c3389881c9af0105b0fc6207734"
+      "hash": "f550a972dbd0a78e11b834781093f1bdc0181ebf"
     },
     "com.itkamianets.3d-unity-inventory": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-inventory.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-inventory.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "cd26934b81437fa83d155c4f7015400b1f6adb10"
+      "hash": "8be5d2bc03b3f828df48bdaf983cedbdcb7e1c02"
     },
     "com.itkamianets.3d-unity-net": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-net.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-net.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.netcode.gameobjects": "2.9.2",
         "com.unity.services.multiplayer": "2.4.1"
       },
-      "hash": "c7d68f77aa6af368b41df3b36c0b38f8df9aefb1"
+      "hash": "2186adc31086471a64381f6a1ede31f663f8e8e8"
     },
     "com.itkamianets.3d-unity-save": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-save.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-save.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.nuget.newtonsoft-json": "3.2.2"
       },
-      "hash": "9139076bcd35261d654c4241f37881da34aa0505"
+      "hash": "528f16128cf6f0c888155924e58f839979b877e4"
     },
     "com.itkamianets.3d-unity-shell": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-shell.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-shell.git#v0.4.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.ugui": "2.6.0",
-        "com.unity.inputsystem": "1.20.0"
+        "com.unity.inputsystem": "1.20.0",
+        "com.itkamianets.3d-unity-account": "0.3.0",
+        "com.itkamianets.3d-unity-core": "0.2.0",
+        "com.itkamianets.3d-unity-input": "0.2.0",
+        "com.itkamianets.3d-unity-net": "0.2.0",
+        "com.itkamianets.3d-unity-ui": "0.2.0",
+        "com.itkamianets.3d-unity-update": "0.2.0"
       },
-      "hash": "b54e00b5ac69fc0e028e91d65d6fd1531dfc333b"
+      "hash": "c135075ec06e7018f0585c1877dbff4cc9697cd8"
     },
     "com.itkamianets.3d-unity-ui": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-ui.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-ui.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.ugui": "2.6.0",
-        "com.unity.inputsystem": "1.20.0"
+        "com.unity.inputsystem": "1.20.0",
+        "com.itkamianets.3d-unity-input": "0.2.0"
       },
-      "hash": "8e6507c4f40f6b8366e9d17fb05a5c3032b6b59b"
+      "hash": "6c5730bbdf38927a2eac1dcb3e3fb335ddaea10c"
     },
     "com.itkamianets.3d-unity-update": {
-      "version": "https://github.com/IT-Kamianets/3d-unity-update.git",
+      "version": "https://github.com/IT-Kamianets/3d-unity-update.git#v0.2.0",
       "depth": 0,
       "source": "git",
       "dependencies": {
         "com.unity.modules.unitywebrequest": "1.0.0",
         "com.unity.modules.jsonserialize": "1.0.0"
       },
-      "hash": "bfe4d27e4e8efc131810b962c09c53fe3b3993b0"
+      "hash": "aca6168d878a305cadc383824b2127a8ebb463b4"
     },
     "com.itkamianets.temnorid-village": {
-      "version": "https://github.com/WebArtWork/temnorid-village.git",
+      "version": "https://github.com/WebArtWork/temnorid-village.git#v0.1.1",
       "depth": 0,
       "source": "git",
       "dependencies": {
-        "com.unity.nuget.newtonsoft-json": "3.2.2"
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.itkamianets.3d-unity-account": "0.3.0"
       },
-      "hash": "fca45eeafad421df28341841f5a906f5834774fb"
+      "hash": "ea3ed5e15ff9173f7977580c724cbe3960b241f8"
     },
     "com.unity.ai.navigation": {
       "version": "2.0.16",
@@ -205,240 +224,6 @@
       "depth": 3,
       "source": "builtin",
       "dependencies": {}
-    },
-    "com.unity.netcode.gameobjects": {
-      "version": "2.13.3",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.transport": "2.6.0",
-        "com.unity.nuget.mono-cecil": "1.11.4"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.nuget.mono-cecil": {
-      "version": "1.11.6",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.nuget.newtonsoft-json": {
-      "version": "3.2.2",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.pipeline": {
-      "version": "0.9.1-exp.1",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.test-framework": "1.1.33",
-        "com.unity.nuget.mono-cecil": "1.11.6",
-        "com.unity.modules.uielements": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.screencapture": "1.0.0",
-        "com.unity.nuget.newtonsoft-json": "3.0.2"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.profiling.core": {
-      "version": "1.0.3",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.render-pipelines.core": {
-      "version": "17.6.0",
-      "depth": 1,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.burst": "1.8.14",
-        "com.unity.collections": "2.4.3",
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.profiling.core": "1.0.3"
-      }
-    },
-    "com.unity.render-pipelines.universal": {
-      "version": "17.6.0",
-      "depth": 0,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.render-pipelines.core": "17.6.0",
-        "com.unity.shadergraph": "17.6.0",
-        "com.unity.render-pipelines.universal-config": "17.6.0"
-      }
-    },
-    "com.unity.render-pipelines.universal-config": {
-      "version": "17.6.0",
-      "depth": 1,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.render-pipelines.core": "17.6.0"
-      }
-    },
-    "com.unity.searcher": {
-      "version": "4.9.5",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.authentication": {
-      "version": "3.8.0",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.ugui": "1.0.0",
-        "com.unity.services.core": "1.18.0",
-        "com.unity.nuget.newtonsoft-json": "3.2.2",
-        "com.unity.modules.unitywebrequest": "1.0.0"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.core": {
-      "version": "1.18.0",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.modules.androidjni": "1.0.0",
-        "com.unity.nuget.newtonsoft-json": "3.2.2",
-        "com.unity.modules.unitywebrequest": "1.0.0"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.deployment": {
-      "version": "1.7.2",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.services.core": "1.15.1",
-        "com.unity.services.deployment.api": "1.1.2"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.deployment.api": {
-      "version": "1.1.3",
-      "depth": 3,
-      "source": "registry",
-      "dependencies": {},
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.multiplayer": {
-      "version": "2.4.1",
-      "depth": 1,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.transport": "2.7.4",
-        "com.unity.collections": "2.6.8",
-        "com.unity.services.qos": "1.5.1",
-        "com.unity.services.core": "1.18.0",
-        "com.unity.services.wire": "1.5.1",
-        "com.unity.services.deployment": "1.7.2",
-        "com.unity.nuget.newtonsoft-json": "3.2.2",
-        "com.unity.modules.unitywebrequest": "1.0.0",
-        "com.unity.services.authentication": "3.8.0"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.qos": {
-      "version": "1.5.1",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.collections": "1.2.4",
-        "com.unity.services.core": "1.12.5",
-        "com.unity.nuget.newtonsoft-json": "3.0.2",
-        "com.unity.modules.unitywebrequest": "1.0.0",
-        "com.unity.services.authentication": "3.5.2"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.services.wire": {
-      "version": "1.6.1",
-      "depth": 2,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.services.core": "1.12.5",
-        "com.unity.nuget.newtonsoft-json": "3.2.1",
-        "com.unity.services.authentication": "2.7.4"
-      },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.shadergraph": {
-      "version": "17.6.0",
-      "depth": 1,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.render-pipelines.core": "17.6.0",
-        "com.unity.searcher": "4.9.5",
-        "com.unity.graph-authoring": "1.0.0"
-      }
-    },
-    "com.unity.test-framework": {
-      "version": "1.8.0",
-      "depth": 0,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.ext.nunit": "2.1.0",
-        "com.unity.modules.imgui": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0"
-      }
-    },
-    "com.unity.test-framework.performance": {
-      "version": "6.6.0",
-      "depth": 3,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.test-framework": "1.1.33",
-        "com.unity.modules.jsonserialize": "1.0.0"
-      }
-    },
-    "com.unity.timeline": {
-      "version": "6.6.0",
-      "depth": 0,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.modules.director": "1.0.0",
-        "com.unity.modules.animation": "1.0.0",
-        "com.unity.modules.audio": "1.0.0",
-        "com.unity.modules.particlesystem": "1.0.0"
-      }
-    },
-    "com.unity.transport": {
-      "version": "6.6.0",
-      "depth": 2,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.collections": "6.5.0",
-        "com.unity.burst": "1.8.24",
-        "com.unity.mathematics": "1.4.0"
-      }
-    },
-    "com.unity.ugui": {
-      "version": "2.6.0",
-      "depth": 0,
-      "source": "builtin",
-      "dependencies": {
-        "com.unity.modules.ui": "1.0.0",
-        "com.unity.modules.imgui": "1.0.0",
-        "com.unity.modules.audio": "1.0.0",
-        "com.unity.modules.physics2d": "1.0.0",
-        "com.unity.modules.physics": "1.0.0"
-      }
-    },
-    "com.unity.visualscripting": {
-      "version": "1.9.12",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.ugui": "2.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0"
-      },
-      "url": "https://packages.unity.com"
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
@@ -729,6 +514,252 @@
         "com.unity.modules.jsonserialize": "1.0.0",
         "com.unity.modules.subsystems": "1.0.0"
       }
+    },
+    "com.unity.netcode.gameobjects": {
+      "version": "2.13.3",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.transport": "2.6.0",
+        "com.unity.nuget.mono-cecil": "1.11.4"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.mono-cecil": {
+      "version": "1.11.6",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "version": "3.2.2",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.pipeline": {
+      "version": "0.9.1-exp.1",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33",
+        "com.unity.nuget.mono-cecil": "1.11.6",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.screencapture": "1.0.0",
+        "com.unity.nuget.newtonsoft-json": "3.0.2"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.profiling.core": {
+      "version": "1.0.3",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.render-pipelines.core": {
+      "version": "17.6.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.burst": "1.8.14",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.profiling.core": "1.0.3"
+      }
+    },
+    "com.unity.render-pipelines.universal": {
+      "version": "17.6.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.6.0",
+        "com.unity.shadergraph": "17.6.0",
+        "com.unity.render-pipelines.universal-config": "17.6.0"
+      }
+    },
+    "com.unity.render-pipelines.universal-config": {
+      "version": "17.6.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.6.0"
+      }
+    },
+    "com.unity.searcher": {
+      "version": "4.9.5",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.authentication": {
+      "version": "3.8.0",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ugui": "1.0.0",
+        "com.unity.services.core": "1.18.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.core": {
+      "version": "1.18.0",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.modules.androidjni": "1.0.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.unity.modules.unitywebrequest": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.deployment": {
+      "version": "1.7.2",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.services.core": "1.15.1",
+        "com.unity.services.deployment.api": "1.1.2"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.deployment.api": {
+      "version": "1.1.3",
+      "depth": 3,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.multiplayer": {
+      "version": "2.4.1",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.transport": "2.7.4",
+        "com.unity.collections": "2.6.8",
+        "com.unity.services.qos": "1.5.1",
+        "com.unity.services.core": "1.18.0",
+        "com.unity.services.wire": "1.5.1",
+        "com.unity.services.deployment": "1.7.2",
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.services.authentication": "3.8.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.qos": {
+      "version": "1.5.1",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.collections": "1.2.4",
+        "com.unity.services.core": "1.12.5",
+        "com.unity.nuget.newtonsoft-json": "3.0.2",
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.services.authentication": "3.5.2"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.services.wire": {
+      "version": "1.6.1",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.services.core": "1.12.5",
+        "com.unity.nuget.newtonsoft-json": "3.2.1",
+        "com.unity.services.authentication": "2.7.4"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.shadergraph": {
+      "version": "17.6.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.6.0",
+        "com.unity.searcher": "4.9.5",
+        "com.unity.graph-authoring": "1.0.0"
+      }
+    },
+    "com.unity.test-framework": {
+      "version": "1.8.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.1.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.test-framework.performance": {
+      "version": "6.6.0",
+      "depth": 3,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.timeline": {
+      "version": "6.6.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.director": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.particlesystem": "1.0.0"
+      }
+    },
+    "com.unity.transport": {
+      "version": "6.6.0",
+      "depth": 2,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.collections": "6.5.0",
+        "com.unity.burst": "1.8.24",
+        "com.unity.mathematics": "1.4.0"
+      }
+    },
+    "com.unity.ugui": {
+      "version": "2.6.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.physics2d": "1.0.0",
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "com.unity.visualscripting": {
+      "version": "1.9.12",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.webartwork.temnorid-shell": {
+      "version": "https://github.com/WebArtWork/temnorid-shell.git#v0.1.0",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.itkamianets.3d-unity-account": "0.3.0",
+        "com.itkamianets.3d-unity-shell": "0.4.0",
+        "com.unity.nuget.newtonsoft-json": "3.2.2",
+        "com.itkamianets.3d-unity-core": "0.2.0"
+      },
+      "hash": "4ac5f9486f857926d8ddac45a6577c77d4779786"
     }
   }
 }

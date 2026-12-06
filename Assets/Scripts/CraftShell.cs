@@ -1,4 +1,5 @@
 using ITKamianets.Engine.Shell;
+using Temnorid.Shell;
 using UnityEngine;
 
 namespace Temnorid.Craft
@@ -11,7 +12,7 @@ namespace Temnorid.Craft
 		[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
 		static void Configure()
 		{
-			ShellConfig.Current = new ShellConfig
+			ShellConfig.Current = TemnoridShell.Configure(new ShellConfig
 			{
 				Title = "Temnorid Craft",
 				Tagline = "Gather. Carry. Store.",
@@ -25,7 +26,7 @@ namespace Temnorid.Craft
 				SkipLanding = true,
 				GameScene = "Main",
 				Accent = new Color(0.55f, 0.85f, 0.4f),
-			};
+			});
 		}
 	}
 }
