@@ -1775,6 +1775,501 @@
           }
         }
       }
+    },
+    {
+      "id": "buildings/foundation",
+      "name": "Foundation",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/foundation.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a building site at the very start: a low rectangular limestone foundation one course high, wooden stakes at the corners joined by a taut rope, a small pile of cut stones and a stack of planks beside it, a wheelbarrow",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/free-place",
+      "name": "Free place",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/free-place.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -3.5,
+          "y": 0,
+          "z": -3.5
+        },
+        "max": {
+          "x": 3.5,
+          "y": 1.2,
+          "z": 3.5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "an empty building place: a square of trampled earth edged with a few flat stones, one short wooden post with a blank board on it, a little grass at the edges",
+            "budget": 1500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/tree-birch",
+      "name": "Birch tree",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/tree-birch.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -1.75,
+          "y": 0,
+          "z": -1.75
+        },
+        "max": {
+          "x": 1.75,
+          "y": 9,
+          "z": 1.75
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a single slender birch tree with a white bark trunk marked with dark streaks, a light airy crown of small flat-faceted yellow-green leaf clumps",
+            "budget": 2000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/bush",
+      "name": "Bush",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/bush.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -1.1,
+          "y": 0,
+          "z": -1.1
+        },
+        "max": {
+          "x": 1.1,
+          "y": 1.4,
+          "z": 1.1
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a single round low bush of dense flat-faceted dark green leaf clumps, a few small red berries",
+            "budget": 1500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/flowers",
+      "name": "Wildflowers",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/flowers.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -0.6,
+          "y": 0,
+          "z": -0.6
+        },
+        "max": {
+          "x": 0.6,
+          "y": 0.6,
+          "z": 0.6
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a small clump of meadow wildflowers in grass: white chamomile, blue cornflowers and a few red poppies",
+            "budget": 1500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/fence",
+      "name": "Fence section",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/fence.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -2,
+          "y": 0,
+          "z": -0.15
+        },
+        "max": {
+          "x": 2,
+          "y": 1.2,
+          "z": 0.15
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "one straight section of a rustic wooden fence about 4 m long: three split posts and rough horizontal rails, both ends cut flat so sections join",
+            "budget": 1000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/haystack",
+      "name": "Haystack",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/haystack.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -1.25,
+          "y": 0,
+          "z": -1.25
+        },
+        "max": {
+          "x": 1.25,
+          "y": 3.5,
+          "z": 1.25
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a tall rounded haystack built round a wooden pole, golden-brown hay in chunky clumps, a pitchfork leaning on it",
+            "budget": 1500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/hay-cart",
+      "name": "Hay cart",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/hay-cart.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -1.6,
+          "y": 0,
+          "z": -0.9
+        },
+        "max": {
+          "x": 1.6,
+          "y": 2.2,
+          "z": 0.9
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a two-wheeled wooden farm cart with big spoked wheels, loaded high with golden hay, its shafts resting on the ground",
+            "budget": 2500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/lantern-post",
+      "name": "Lantern post",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/lantern-post.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -0.5,
+          "y": 0,
+          "z": -0.3
+        },
+        "max": {
+          "x": 0.5,
+          "y": 3,
+          "z": 0.3
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a wooden post about 3 m tall with a short arm and an iron lantern hanging from it, a limestone block at the base",
+            "budget": 1000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/signpost",
+      "name": "Signpost",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/signpost.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -0.7,
+          "y": 0,
+          "z": -0.6
+        },
+        "max": {
+          "x": 0.7,
+          "y": 2.4,
+          "z": 0.6
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a wooden signpost with three blank arrow-shaped boards pointing different ways, a little stone pile at its foot",
+            "budget": 1000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/hills",
+      "name": "Hills",
+      "kind": "model",
+      "source": {
+        "uri": "Assets/Models/terrain/hills.glb",
+        "format": "glb"
+      },
+      "bounds": {
+        "min": {
+          "x": -60,
+          "y": 0,
+          "z": -25
+        },
+        "max": {
+          "x": 60,
+          "y": 25,
+          "z": 25
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a wide low range of three rounded green hills, gentle grassy slopes with clumps of tiny trees and a limestone outcrop",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
     }
   ]
 }
