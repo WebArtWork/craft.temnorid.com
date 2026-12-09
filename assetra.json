@@ -835,6 +835,10 @@
       "id": "buildings/stonecutter",
       "name": "Stonecutter",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/stonecutter.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -876,6 +880,10 @@
       "id": "buildings/foundry",
       "name": "Foundry",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/foundry.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -917,6 +925,10 @@
       "id": "buildings/pottery",
       "name": "Pottery",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/pottery.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -958,6 +970,10 @@
       "id": "buildings/mill",
       "name": "Mill",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/mill.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -999,6 +1015,10 @@
       "id": "buildings/bakery",
       "name": "Bakery",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/bakery.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -1040,6 +1060,10 @@
       "id": "buildings/academy",
       "name": "Academy",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/academy.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3.45,
@@ -1081,6 +1105,10 @@
       "id": "buildings/stable",
       "name": "Stable",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/stable.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3.9,
@@ -1122,6 +1150,10 @@
       "id": "buildings/workshop",
       "name": "Workshop",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/workshop.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -1163,6 +1195,10 @@
       "id": "buildings/infirmary",
       "name": "Infirmary",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/infirmary.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -1204,6 +1240,10 @@
       "id": "buildings/arena",
       "name": "Arena",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/arena.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -7.5,
@@ -1245,6 +1285,10 @@
       "id": "buildings/tavern",
       "name": "Tavern",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/tavern.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -1286,6 +1330,10 @@
       "id": "buildings/castle",
       "name": "Castle",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/castle.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -4.9,
@@ -1327,6 +1375,10 @@
       "id": "buildings/town-hall",
       "name": "Town hall",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/town-hall.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3.45,
@@ -1368,6 +1420,10 @@
       "id": "buildings/treasury",
       "name": "Treasury",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/treasury.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3.45,
@@ -1409,6 +1465,10 @@
       "id": "buildings/wall-segment",
       "name": "Wall segment",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/wall-segment.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3,
@@ -1450,6 +1510,10 @@
       "id": "buildings/wall-tower",
       "name": "Wall tower",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/wall-tower.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -1.6,
@@ -1491,6 +1555,10 @@
       "id": "buildings/wall-gate",
       "name": "Wall gate",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/wall-gate.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -3,
@@ -1532,6 +1600,10 @@
       "id": "buildings/scaffold",
       "name": "Scaffold",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/buildings/scaffold.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.9,
@@ -1573,6 +1645,10 @@
       "id": "props/tree-oak",
       "name": "Oak tree",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/tree-oak.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -2.5,
@@ -1614,6 +1690,10 @@
       "id": "props/tree-pine",
       "name": "Pine tree",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/tree-pine.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -1.75,
@@ -1655,6 +1735,10 @@
       "id": "props/rock",
       "name": "Rock",
       "kind": "model",
+      "source": {
+        "uri": "Assets/Models/props/rock.glb",
+        "format": "glb"
+      },
       "bounds": {
         "min": {
           "x": -1.25,

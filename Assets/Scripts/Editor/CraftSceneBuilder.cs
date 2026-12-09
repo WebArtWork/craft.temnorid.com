@@ -80,13 +80,13 @@ namespace Temnorid.Craft.EditorTools
 		}
 
 		/// <summary>
-		/// Every model that exists for the village (<c>Assets/Models/buildings/*.glb</c> and <c>Assets/Models/terrain/*.glb</c>, ids as in <c>assetra.json</c>).
+		/// Every model that exists for the village (<c>Assets/Models/buildings</c>, <c>terrain</c> and <c>props</c>, ids as in <c>assetra.json</c>).
 		/// The village draws them in place of its boxes; a building or plot with no model yet stays a box. Rebuild the scene after adding a model.
 		/// </summary>
 		static System.Collections.Generic.List<VillageModel> VillageModels()
 		{
 			var models = new System.Collections.Generic.List<VillageModel>();
-			foreach (var group in new[] { "buildings", "terrain" })
+			foreach (var group in new[] { "buildings", "terrain", "props" })
 			{
 				var folder = "Assets/Models/" + group;
 				if (!AssetDatabase.IsValidFolder(folder)) continue;
