@@ -1,0 +1,3 @@
+Meshy image-to-3d, 2026-12-09, meshy-cli 0.8.9, 15 credits.
+meshy image-to-3d create --image-url Art/Models/buildings/embassy/reference.png --model-type smart-topology --target-polycount <budget> --texture-resolution 2k --target-formats glb -o Art/Models/buildings/embassy/meshy/
+Result: 5604 triangles, one mesh, three 2048 textures, 8.0MB, about 1 unit in size (W=0.798 D=0.949 H=0.784), centred pivot.

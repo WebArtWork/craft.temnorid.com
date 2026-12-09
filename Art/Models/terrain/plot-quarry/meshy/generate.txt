@@ -1,0 +1,3 @@
+Meshy image-to-3d, 2026-12-09, meshy-cli 0.8.9, 15 credits.
+meshy image-to-3d create --image-url Art/Models/terrain/plot-quarry/reference.png --model-type smart-topology --target-polycount <budget> --texture-resolution 2k --target-formats glb -o Art/Models/terrain/plot-quarry/meshy/
+Result: 4167 triangles, one mesh, three 2048 textures, 7.8MB, about 1 unit in size (W=0.959 D=0.898 H=0.378), centred pivot.
