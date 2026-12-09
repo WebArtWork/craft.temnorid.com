@@ -4,6 +4,9 @@
     "references": [
         "ITKamianets.Engine.Core",
         "ITKamianets.Engine.Input",
+        "ITKamianets.Engine.Character",
+        "ITKamianets.Engine.CharacterView.Camera",
+        "ITKamianets.Engine.CharacterView.Controls",
         "ITKamianets.Engine.Save",
         "ITKamianets.Engine.Inventory",
         "Unity.InputSystem",

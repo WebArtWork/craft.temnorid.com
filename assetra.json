@@ -12,8 +12,756 @@
         "project": "craft-temnorid",
         "name": "Temnorid Craft",
         "modelsDir": "Assets/Models"
+      },
+      "production": {
+        "style": "Low-poly fantasy game asset with large visible flat facets and hand-painted textures, semi-realistic proportions, like World of Warcraft but more realistic. Muted earthy palette (warm grey steel, brown leather, oat cloth, limestone, dark timber) with at most one deep navy blue accent. Chunky readable shapes, worn edges, matt surfaces, no text or logos. A peaceful village of a medieval Podillian lord in late summer: whitewashed timber-and-clay walls, thatch and shingle roofs, limestone for the important buildings, warm daylight.",
+        "workDir": "Art/Models",
+        "artDirection": [
+          "../art/temnorid-art-direction.md",
+          "../art/craft-art-direction.md"
+        ]
       }
     }
   },
-  "assets": []
+  "assets": [
+    {
+      "id": "characters/worker",
+      "name": "Worker (player)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -0.35,
+          "y": 0,
+          "z": -0.35
+        },
+        "max": {
+          "x": 0.35,
+          "y": 1.8,
+          "z": 0.35
+        }
+      },
+      "placeholder": {
+        "shape": "capsule",
+        "color": {
+          "r": 0.2,
+          "g": 0.45,
+          "b": 0.9
+        }
+      },
+      "metadata": {
+        "tags": [
+          "character",
+          "rigged"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a village worker in a linen shirt, wool tunic and navy hood, leather belt with pouches, a large wooden-frame backpack, sturdy boots, no armour, T-pose",
+            "budget": 15000,
+            "textureSize": 2048,
+            "rigged": true,
+            "maker": "meshy-website"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/warehouse",
+      "name": "Warehouse",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.9,
+          "y": 0,
+          "z": -3.3
+        },
+        "max": {
+          "x": 3.9,
+          "y": 5.6,
+          "z": 3.3
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.86,
+          "g": 0.78,
+          "b": 0.62
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a long low warehouse of dark timber on a limestone base, a wide double door, a hoist beam over it, crates, barrels and stacked logs by the door",
+            "budget": 8000,
+            "textureSize": 2048,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/hall",
+      "name": "Lord's hall",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -4.9,
+          "y": 0,
+          "z": -4.15
+        },
+        "max": {
+          "x": 4.9,
+          "y": 7.7,
+          "z": 4.15
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.9,
+          "g": 0.8,
+          "b": 0.45
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a lord's hall of warm grey limestone with a steep dark shingle roof, a heavy timber door, small windows and a navy banner with three cream mountain peaks over the door",
+            "budget": 10000,
+            "textureSize": 2048,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/granary",
+      "name": "Granary",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.7,
+          "y": 0,
+          "z": -3.15
+        },
+        "max": {
+          "x": 3.7,
+          "y": 5.3,
+          "z": 3.15
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.86,
+          "g": 0.78,
+          "b": 0.62
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a granary of timber and whitewashed clay raised on stone posts, a steep thatched roof, a short ladder to the door, grain sacks below",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/well",
+      "name": "Well",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -1.3,
+          "y": 0,
+          "z": -1.1
+        },
+        "max": {
+          "x": 1.3,
+          "y": 2,
+          "z": 1.1
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.7,
+          "g": 0.58,
+          "b": 0.4
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a round limestone well with a small shingle roof on two posts, a wooden crank and a bucket",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/sawmill",
+      "name": "Sawmill",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.75,
+          "y": 0,
+          "z": -2.35
+        },
+        "max": {
+          "x": 2.75,
+          "y": 4.8,
+          "z": 2.35
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "an open-sided timber sawmill shed with a shingle roof, a big two-man saw on a trestle, a log pile and planks stacked against the wall",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/rally-point",
+      "name": "Rally point",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.65,
+          "y": 0,
+          "z": -2.25
+        },
+        "max": {
+          "x": 2.65,
+          "y": 5,
+          "z": 2.25
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a low square timber platform with a tall pole and a navy war banner, a weapon rack and a war drum",
+            "budget": 4000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/barracks",
+      "name": "Barracks",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.55,
+          "y": 0,
+          "z": -3
+        },
+        "max": {
+          "x": 3.55,
+          "y": 4.9,
+          "z": 3
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a long timber barracks on a limestone base, a shingle roof, shields hung on the wall, a weapon rack and a straw training dummy by the door",
+            "budget": 7000,
+            "textureSize": 2048,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/marketplace",
+      "name": "Marketplace",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.3,
+          "y": 0,
+          "z": -2.8
+        },
+        "max": {
+          "x": 3.3,
+          "y": 4.8,
+          "z": 2.8
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a covered market hall open on the front, a timber frame and shingle roof, a counter with sacks, baskets and a pair of scales, cloth awnings in faded colours",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/smithy",
+      "name": "Smithy",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.65,
+          "y": 0,
+          "z": -2.25
+        },
+        "max": {
+          "x": 2.65,
+          "y": 4.5,
+          "z": 2.25
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a squat stone-and-timber smithy with a big limestone chimney, an open front with an anvil on a stump, a forge glow, tools on the wall",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/cranny",
+      "name": "Cranny",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.65,
+          "y": 0,
+          "z": -2.25
+        },
+        "max": {
+          "x": 2.65,
+          "y": 3,
+          "z": 2.25
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a half-sunken earth cellar with a turf-covered roof, a heavy timber hatch door with iron bands, and a few barrels by the entrance",
+            "budget": 4000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/embassy",
+      "name": "Embassy",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.15,
+          "y": 0,
+          "z": -2.7
+        },
+        "max": {
+          "x": 3.15,
+          "y": 4.5,
+          "z": 2.7
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a neat two-storey house of limestone and whitewashed plaster, a shingle roof, a carved door and several banners of different houses on short poles",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-forest",
+      "name": "Forest plot (wood)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 7,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.25,
+          "g": 0.42,
+          "b": 0.18
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "four or five low-poly oak and pine trees, a chopping stump with an axe in it and a few cut logs, on a square patch of ground",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-quarry",
+      "name": "Quarry plot (stone)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 3,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.55,
+          "g": 0.55,
+          "b": 0.58
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a low limestone outcrop with a cut face, square stone blocks stacked beside it and a pickaxe",
+            "budget": 4000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-mine",
+      "name": "Mine plot (iron)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 3.5,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.3,
+          "g": 0.34,
+          "b": 0.44
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a dark rock mound with a timber-framed mine entrance, rust-coloured ore veins and a small ore cart",
+            "budget": 5000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-pond",
+      "name": "Pond plot (water)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 1.5,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.3,
+          "g": 0.5,
+          "b": 0.75
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a small round pond with a limestone rim, reeds, a short wooden jetty, the water a flat blue surface",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-grain",
+      "name": "Grain plot (grain)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 1.8,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.85,
+          "g": 0.72,
+          "b": 0.3
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "rows of golden wheat, a few sheaves and a small scarecrow in a navy rag",
+            "budget": 5000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "terrain/plot-clay",
+      "name": "Clay plot (clay)",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "max": {
+          "x": 5,
+          "y": 1.5,
+          "z": 5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.75,
+          "g": 0.45,
+          "b": 0.25
+        }
+      },
+      "metadata": {
+        "tags": [
+          "terrain"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a shallow orange-brown clay pit with dug mounds, a wooden shovel and a wicker basket of clay",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    }
+  ]
 }

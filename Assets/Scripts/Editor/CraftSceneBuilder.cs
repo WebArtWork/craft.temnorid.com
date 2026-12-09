@@ -76,6 +76,30 @@ namespace Temnorid.Craft.EditorTools
 			var view = new GameObject("Village").AddComponent<VillageView>();
 			view.LitTemplate = Mat("VillageLit", Color.white);
 			view.TextMaterial = GrayboxBuilder.WorldTextMaterial(Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"), MaterialDir);
+			view.Models = VillageModels();
+		}
+
+		/// <summary>
+		/// Every model that exists for the village (<c>Assets/Models/buildings/*.glb</c> and <c>Assets/Models/terrain/*.glb</c>, ids as in <c>assetra.json</c>).
+		/// The village draws them in place of its boxes; a building or plot with no model yet stays a box. Rebuild the scene after adding a model.
+		/// </summary>
+		static System.Collections.Generic.List<VillageModel> VillageModels()
+		{
+			var models = new System.Collections.Generic.List<VillageModel>();
+			foreach (var group in new[] { "buildings", "terrain" })
+			{
+				var folder = "Assets/Models/" + group;
+				if (!AssetDatabase.IsValidFolder(folder)) continue;
+				foreach (var guid in AssetDatabase.FindAssets("t:GameObject", new[] { folder }))
+				{
+					var path = AssetDatabase.GUIDToAssetPath(guid);
+					if (!path.EndsWith(".glb", StringComparison.OrdinalIgnoreCase)) continue;
+					var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+					if (prefab != null) models.Add(new VillageModel { Id = group + "/" + System.IO.Path.GetFileNameWithoutExtension(path), Prefab = prefab });
+				}
+			}
+			Debug.Log("[Craft] Village models: " + models.Count);
+			return models;
 		}
 
 		// ---- the worker ----
@@ -91,6 +115,7 @@ namespace Temnorid.Craft.EditorTools
 			player.AddComponent<CharacterController>();
 			player.AddComponent<CharacterMotor>();
 			player.AddComponent<CharacterViewControls>();
+			player.AddComponent<MmoControls>();
 			player.AddComponent<PlayerWorker>();
 			player.AddComponent<AssetIdTag>().Id = "characters/worker";
 
