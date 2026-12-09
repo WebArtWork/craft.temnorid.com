@@ -1,0 +1,3 @@
+Meshy image-to-3d, 2026-12-09, meshy-cli 0.8.9, 15 credits, 60 s.
+meshy image-to-3d create --image-url Art/Models/buildings/hall/reference.png --model-type smart-topology --target-polycount 10000 --texture-resolution 2k --target-formats glb -o Art/Models/buildings/hall/meshy/
+Result: 10,208 triangles, one mesh, three 2048 textures (base colour, metallic-roughness, normal), 9.7 MB, about 1 unit tall, centred pivot.
