@@ -33,8 +33,6 @@ namespace Temnorid.Craft.EditorTools
 			PlayerSettings.fullScreenMode = FullScreenMode.FullScreenWindow;
 
 			var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
-			RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Flat;
-			RenderSettings.ambientLight = new Color(0.62f, 0.66f, 0.74f);
 
 			var world = new GameObject("World").transform;
 			BuildGround(world);
@@ -66,8 +64,11 @@ namespace Temnorid.Craft.EditorTools
 		// farm is grass too. The village draws its own ground on top of it.
 		static void BuildGround(Transform world)
 		{
-			var grass = Mat("Grass", new Color(0.33f, 0.55f, 0.28f));
-			Prim(PrimitiveType.Cube, "SafetyGround", world, new Vector3(0f, -0.8f, 0f), new Vector3(600f, 1f, 600f), grass, true);
+			Prim(PrimitiveType.Cube, "SafetyGround", world, new Vector3(0f, -0.8f, 0f), new Vector3(600f, 1f, 600f), Mat("Grass", new Color(0.33f, 0.55f, 0.28f)), true)
+				.GetComponent<Renderer>().enabled = false;
+			// The land to the horizon: one big grass sheet under everything, faded into the sky by the fog.
+			var land = Prim(PrimitiveType.Plane, "Land", world, new Vector3(0f, -0.05f, 0f), new Vector3(200f, 1f, 200f), LandTiled(CraftLand.Grass(), 2000f));
+			land.name = "Land";
 		}
 
 		/// <summary>The village view: its materials are set here so the shaders are part of the build; the village itself is drawn when the game starts.</summary>
@@ -77,6 +78,9 @@ namespace Temnorid.Craft.EditorTools
 			view.LitTemplate = Mat("VillageLit", Color.white);
 			view.TextMaterial = GrayboxBuilder.WorldTextMaterial(Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"), MaterialDir);
 			view.Models = VillageModels();
+			view.GroundMaterial = CraftLand.Grass();
+			view.RoadMaterial = CraftLand.Dirt();
+			view.PlazaMaterial = CraftLand.Sand();
 		}
 
 		/// <summary>
@@ -150,6 +154,7 @@ namespace Temnorid.Craft.EditorTools
 			light.type = LightType.Directional;
 			light.intensity = 1.15f;
 			light.shadows = LightShadows.Soft;
+			CraftLand.ApplySky(light, camera);
 			return camera;
 		}
 
@@ -157,6 +162,18 @@ namespace Temnorid.Craft.EditorTools
 
 		// Shared with the other games: 3d-unity-graybox.
 		static GameObject Prim(PrimitiveType type, string name, Transform parent, Vector3 position, Vector3 scale, Material material, bool keepCollider = false) => GrayboxBuilder.Prim(type, name, parent, position, scale, material, keepCollider);
+
+		/// <summary>A material asset that repeats <paramref name="material"/>'s texture every 8 m across a sheet <paramref name="size"/> metres wide.</summary>
+		static Material LandTiled(Material material, float size)
+		{
+			var path = MaterialDir + "/" + material.name + "Far.mat";
+			var tiled = AssetDatabase.LoadAssetAtPath<Material>(path);
+			if (tiled == null) { tiled = new Material(material); AssetDatabase.CreateAsset(tiled, path); }
+			tiled.CopyPropertiesFromMaterial(material);
+			tiled.SetTextureScale("_BaseMap", new Vector2(size / 8f, size / 8f));
+			EditorUtility.SetDirty(tiled);
+			return tiled;
+		}
 
 		static Material Mat(string name, Color colour) => GrayboxBuilder.Mat(name, colour, MaterialDir, 0.15f);
 	}
