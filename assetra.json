@@ -830,6 +830,867 @@
           }
         }
       }
+    },
+    {
+      "id": "buildings/stonecutter",
+      "name": "Stonecutter",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5.1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "an open stone yard under a lean-to shingle roof on timber posts, a heavy stone-cutting bench with a half-dressed limestone block, chisels and mallets, a neat stack of cut limestone blocks and a pile of chips",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/foundry",
+      "name": "Foundry",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 6.5,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a small limestone smelting house with a tall tapering stone-and-clay furnace stack beside it, big leather bellows, a heap of rust-brown ore, iron bars stacked on a bench, soot on the stones",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/pottery",
+      "name": "Pottery",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5.1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a small whitewashed clay workshop with round corners and a thatched roof, a domed clay kiln beside it, a potter's wheel under a little awning, shelves of orange-brown pots and jugs drying in the sun",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/mill",
+      "name": "Mill",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 9,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a timber post windmill on a low limestone base, a boxy weatherboarded body with a pitched shingle roof, four big lattice sails with oat-coloured cloth, a wooden stair to the door, flour sacks at the foot",
+            "budget": 7000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/bakery",
+      "name": "Bakery",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5.1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a whitewashed timber-and-clay cottage with a shingle roof and a big domed stone bread oven built onto its side with its own short chimney, a bench with round loaves, flour sacks and a stack of firewood",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/academy",
+      "name": "Academy",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.45,
+          "y": 0,
+          "z": -2.95
+        },
+        "max": {
+          "x": 3.45,
+          "y": 6.5,
+          "z": 2.95
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a two-storey limestone house of learning with tall arched windows, a steep shingle roof with a small open bell turret, a stone sundial on a pillar in front, a bench with stacked books and scrolls under the porch",
+            "budget": 7000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/stable",
+      "name": "Stable",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.9,
+          "y": 0,
+          "z": -3.3
+        },
+        "max": {
+          "x": 3.9,
+          "y": 5.2,
+          "z": 3.3
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a long low timber stable with a shingle roof, a row of stalls with half-doors along the front, hay bales and a hay rack, a water trough, a saddle and a bridle on a rail, no horses",
+            "budget": 7000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/workshop",
+      "name": "Workshop",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5.1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a big open timber shed with a shingle roof, a half-built wooden catapult frame inside, a large cart wheel leaning on a post, stacked beams, a carpenter's bench with tools and coils of rope",
+            "budget": 7000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/infirmary",
+      "name": "Infirmary",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5.1,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a long whitewashed timber-and-clay house with a thatched roof, bunches of herbs drying under the eaves, a small fenced herb garden, a wooden cot with a folded linen blanket under a porch, a wash tub, no red cross and no symbols",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/arena",
+      "name": "Arena",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -7.5,
+          "y": 0,
+          "z": -6.35
+        },
+        "max": {
+          "x": 7.5,
+          "y": 4.2,
+          "z": 6.35
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a low oval training arena: a ring of tiered timber benches on a limestone base around a flat sand floor, a timber palisade with one wide gate, two straw training dummies and a weapon rack on the sand, two small navy pennants on the gate",
+            "budget": 9000,
+            "textureSize": 2048,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/tavern",
+      "name": "Tavern",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 6,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a two-storey timber-framed tavern with a whitewashed upper floor that overhangs the lower one, a steep shingle roof with a chimney, a hanging wooden sign carved as a tankard (no text), barrels and a bench by the door, a lantern",
+            "budget": 7000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/castle",
+      "name": "Castle",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -4.9,
+          "y": 0,
+          "z": -4.15
+        },
+        "max": {
+          "x": 4.9,
+          "y": 10,
+          "z": 4.15
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a compact limestone castle: a square keep with battlements, four round corner towers with conical dark shingle roofs, a small gatehouse with a heavy arched timber gate, narrow arrow slits, a tall navy banner with three cream mountain peaks on the keep",
+            "budget": 12000,
+            "textureSize": 2048,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/town-hall",
+      "name": "Town hall",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.45,
+          "y": 0,
+          "z": -2.95
+        },
+        "max": {
+          "x": 3.45,
+          "y": 7.5,
+          "z": 2.95
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a town hall with a limestone ground floor of open round arches, a timber-framed whitewashed upper floor, a steep shingle roof with a small square bell tower in the middle, a navy banner with three cream mountain peaks over the arches",
+            "budget": 8000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/treasury",
+      "name": "Treasury",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3.45,
+          "y": 0,
+          "z": -2.95
+        },
+        "max": {
+          "x": 3.45,
+          "y": 5,
+          "z": 2.95
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a small squat fortified strongroom of thick limestone blocks, a low stone roof, tiny barred windows, a heavy iron-banded door with a big lock, an iron-bound chest by the door, a short navy banner with three cream mountain peaks",
+            "budget": 6000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/wall-segment",
+      "name": "Wall segment",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3,
+          "y": 0,
+          "z": -0.7
+        },
+        "max": {
+          "x": 3,
+          "y": 4.2,
+          "z": 0.7
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "one straight stretch of limestone defensive wall, battlements along the top, a timber walkway behind them, both ends cut flat and square so pieces join end to end, the long side faces the viewer",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/wall-tower",
+      "name": "Wall tower",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -1.6,
+          "y": 0,
+          "z": -1.6
+        },
+        "max": {
+          "x": 1.6,
+          "y": 7,
+          "z": 1.6
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a round limestone wall tower with arrow slits, battlements and a conical dark shingle roof, a small navy pennant on top",
+            "budget": 3000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/wall-gate",
+      "name": "Wall gate",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -3,
+          "y": 0,
+          "z": -1.6
+        },
+        "max": {
+          "x": 3,
+          "y": 7,
+          "z": 1.6
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a limestone gatehouse with a wide round arch and open heavy timber gates, two short square towers with battlements on both sides, a navy banner with three cream mountain peaks over the arch, the ends cut flat so wall pieces join it",
+            "budget": 5000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "buildings/scaffold",
+      "name": "Scaffold",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.9,
+          "y": 0,
+          "z": -2.45
+        },
+        "max": {
+          "x": 2.9,
+          "y": 5,
+          "z": 2.45
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "building"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a timber building scaffold: a rectangular frame of rough poles lashed with rope, plank platforms at two levels, two ladders, a rope hoist with a bucket, a pile of planks and stones at the foot, open and empty inside",
+            "budget": 4000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/tree-oak",
+      "name": "Oak tree",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -2.5,
+          "y": 0,
+          "z": -2.5
+        },
+        "max": {
+          "x": 2.5,
+          "y": 7,
+          "z": 2.5
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a single broad oak tree with a thick gnarled trunk and a big rounded low-poly crown in clumps of flat-faceted leaves, a few roots at the foot",
+            "budget": 2500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/tree-pine",
+      "name": "Pine tree",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -1.75,
+          "y": 0,
+          "z": -1.75
+        },
+        "max": {
+          "x": 1.75,
+          "y": 9,
+          "z": 1.75
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a single tall pine tree with a straight reddish trunk and layered low-poly branches in flat-faceted tiers, a few roots at the foot",
+            "budget": 2000,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
+    },
+    {
+      "id": "props/rock",
+      "name": "Rock",
+      "kind": "model",
+      "bounds": {
+        "min": {
+          "x": -1.25,
+          "y": 0,
+          "z": -1
+        },
+        "max": {
+          "x": 1.25,
+          "y": 1.4,
+          "z": 1
+        }
+      },
+      "placeholder": {
+        "shape": "box",
+        "color": {
+          "r": 0.66,
+          "g": 0.6,
+          "b": 0.6
+        }
+      },
+      "metadata": {
+        "tags": [
+          "prop"
+        ],
+        "properties": {
+          "pivot": "bottom-center",
+          "front": "+Z",
+          "production": {
+            "brief": "a low limestone boulder with a few smaller stones beside it, flat facets, a little moss and grass at the base",
+            "budget": 1500,
+            "textureSize": 1024,
+            "rigged": false,
+            "maker": "meshy-cli"
+          }
+        }
+      }
     }
   ]
 }
