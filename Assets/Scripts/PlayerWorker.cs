@@ -4,8 +4,8 @@ using UnityEngine;
 namespace Temnorid.Craft
 {
 	/// <summary>
-	/// What the player does besides walking: hold E next to a resource to gather it, press E next to the
-	/// warehouse to store the load. It only reads the E action and asks <see cref="CraftGame"/> to do the work.
+	/// What the player does besides walking: hold R next to a resource to gather it, press R next to the
+	/// warehouse to store the load. It only reads the action key (R) and asks <see cref="CraftGame"/> to do the work.
 	/// </summary>
 	public sealed class PlayerWorker : MonoBehaviour
 	{
@@ -60,7 +60,7 @@ namespace Temnorid.Craft
 			{
 				Progress = 0f;
 				var carried = Game.Session.Backpack.TotalItems;
-				Prompt = carried > 0 ? $"{(CraftHud.TouchMode ? "Tap Use" : "Press E")} to store {carried} items in the warehouse" : "Warehouse: your backpack is empty";
+				Prompt = carried > 0 ? $"{(CraftHud.TouchMode ? "Tap Use" : "Press R")} to store {carried} items in the warehouse" : "Warehouse: your backpack is empty";
 				if (carried > 0 && pressedNow) Game.Deposit();
 				return;
 			}
@@ -74,7 +74,7 @@ namespace Temnorid.Craft
 					return;
 				}
 
-				Prompt = $"{(CraftHud.TouchMode ? "Hold Use" : "Hold E")} to gather {node.DisplayName}";
+				Prompt = $"{(CraftHud.TouchMode ? "Hold Use" : "Hold R")} to gather {node.DisplayName}";
 				if (down)
 				{
 					Progress += Time.deltaTime / node.GatherSeconds;

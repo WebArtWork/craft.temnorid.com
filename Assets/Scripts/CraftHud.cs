@@ -86,7 +86,7 @@ namespace Temnorid.Craft
 			_loading = Label(root, "Loading", "", 56, TextAnchor.MiddleCenter, new Vector2(0.1f, 0.4f), new Vector2(0.9f, 0.62f), Color.white);
 			_toast = Label(root, "Toast", "", 44, TextAnchor.MiddleCenter, new Vector2(0.25f, 0.7f), new Vector2(0.75f, 0.78f), Accent);
 			_banner = Label(root, "Banner", "", 80, TextAnchor.MiddleCenter, new Vector2(0.1f, 0.42f), new Vector2(0.9f, 0.62f), new Color(1f, 0.9f, 0.4f));
-			if (!touch) Label(root, "Hint", "WASD move  ·  Shift run  ·  Space jump  ·  hold E gather, press E store  ·  V camera  ·  Esc pause", 22, TextAnchor.LowerLeft, new Vector2(0.015f, 0.01f), new Vector2(0.9f, 0.06f), new Color(1f, 1f, 1f, 0.7f));
+			if (!touch) Label(root, "Hint", "WASD move  ·  Q E turn  ·  Shift run  ·  Space jump  ·  hold R gather, press R store  ·  V camera  ·  Esc pause", 22, TextAnchor.LowerLeft, new Vector2(0.015f, 0.01f), new Vector2(0.9f, 0.06f), new Color(1f, 1f, 1f, 0.7f));
 			else BuildTouch(root);
 
 			_pause = Box("PauseMenu", root, new Vector2(0.35f, 0.32f), new Vector2(0.65f, 0.68f), new Color(0.06f, 0.05f, 0.09f, 0.9f));

@@ -11,10 +11,10 @@ namespace Temnorid.Craft
 	/// Keyboard and mouse controls in the style of classic online RPGs, for the local worker.
 	///
 	/// - The cursor is hidden while no panel is open. Hold Left Alt to show it and click the bars at the edges of the screen.
-	/// - Hold the right button: the mouse turns the camera and the worker with it; A and D step sideways.
+	/// - W and S walk forward and back, A and D step sideways, Q and E turn the worker. R is the action key (gather, store).
+	/// - Hold the right button: the mouse turns the camera and the worker with it; Q and E then step sideways too.
 	/// - Hold the left button: the mouse turns only the camera, to look around while the worker keeps going its own way.
 	/// - Both buttons: run forward. Middle button: run forward until pressed again (or until W or S).
-	/// - Without the right button, A and D turn the worker. W and S walk where the worker faces.
 	/// - The wheel zooms the camera in and out.
 	///
 	/// With a gamepad, a touch screen or a headset it steps aside and <see cref="CharacterViewControls"/> drives the worker as before.
@@ -26,7 +26,7 @@ namespace Temnorid.Craft
 	{
 		const string MapName = "Craft";
 
-		[Tooltip("How fast A and D turn the worker without the right button, in degrees per second.")]
+		[Tooltip("How fast Q and E turn the worker without the right button, in degrees per second.")]
 		public float KeyTurnSpeed = 180f;
 
 		[Tooltip("How fast the camera swings back behind the walking worker after looking around, in degrees per second.")]
@@ -53,6 +53,7 @@ namespace Temnorid.Craft
 		CharacterViewCamera _view;
 		InputAction _autoRun;
 		InputAction _showCursor;
+		InputAction _turn;
 		float _yaw;
 		bool _orbit;
 		bool _steer;
@@ -76,9 +77,15 @@ namespace Temnorid.Craft
 				autoRun.AddBinding("<Keyboard>/numLock", groups: EngineInputActions.Groups.KeyboardMouse);
 				var showCursor = m.AddAction("ShowCursor", InputActionType.Button);
 				showCursor.AddBinding("<Keyboard>/leftAlt", groups: EngineInputActions.Groups.KeyboardMouse);
+				var turn = m.AddAction("Turn", InputActionType.Value);
+				turn.AddCompositeBinding("1DAxis")
+					.With("Negative", "<Keyboard>/q", EngineInputActions.Groups.KeyboardMouse)
+					.With("Positive", "<Keyboard>/e", EngineInputActions.Groups.KeyboardMouse);
 			});
 			_autoRun = map.FindAction("AutoRun");
 			_showCursor = map.FindAction("ShowCursor");
+			_turn = map.FindAction("Turn");
+			UseRForActions(input);
 		}
 
 		void OnDisable() => SetActive(false);
@@ -139,15 +146,17 @@ namespace Temnorid.Craft
 			var forward = stick.y;
 			if (AutoRun || (_orbit && _steer)) forward = 1f;
 
-			var strafe = 0f;
+			// A and D always step sideways; Q and E turn, or step sideways too while the right button steers.
+			var strafe = stick.x;
+			var turnKeys = _turn != null ? _turn.ReadValue<float>() : 0f;
 			if (_steer)
 			{
 				_yaw = yaw;
-				strafe = stick.x;
+				strafe = Mathf.Clamp(strafe + turnKeys, -1f, 1f);
 			}
 			else
 			{
-				var turn = stick.x * KeyTurnSpeed * Time.deltaTime;
+				var turn = turnKeys * KeyTurnSpeed * Time.deltaTime;
 				_yaw = Mathf.Repeat(_yaw + turn, 360f);
 				if (!_orbit)
 				{
@@ -170,6 +179,14 @@ namespace Temnorid.Craft
 				Jump = actions.Jump.WasPressedThisFrame(),
 				Crouch = actions.Crouch.IsPressed(),
 			});
+		}
+
+		/// <summary>E turns in Craft, so the action key (the engine's Interact, E by default) moves to R on the keyboard.</summary>
+		static void UseRForActions(EngineInput input)
+		{
+			var interact = input.Player.Interact;
+			for (var i = 0; i < interact.bindings.Count; i++)
+				if (interact.bindings[i].path == "<Keyboard>/e") interact.ApplyBindingOverride(i, "<Keyboard>/r");
 		}
 
 		void Zoom(EngineInput input, bool overUi)
